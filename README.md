@@ -1,15 +1,17 @@
-# SHOOTING GAME
+# Shooting Game
 
-O jogo consiste em alcançar uma pontuação máxima, atirando no alvo para acrescentar um ponto. Quando acertado, o objeto atinge o alumínio, estabelecendo contacto e, assim, obtendo-se uma pontuação simples. Conectamos ao pin-1 o alvo e o pin-3v a parte de trás, de modo que quando ambos fiquem conectados, a pontuação aumenta em 1 ponto.
+The goal of the game is to reach a maximum score by shooting at a target, earning one point for each successful hit. When the target is hit, the object makes contact with the aluminium, completing the electrical circuit and increasing the score by one point. The target is connected to pin 1, and the back is connected to the 3V pin.
 
-O nosso objetivo foi demonstrar que a programação nem sempre é aborrecida, por assim dizer. Criamos um jogo que utiliza materiais simples, alguns deles recicláveis, e também faz uso de um micro:bit. Este dispositivo oferece grande versatilidade na criação de jogos ou utilidades, suportando programação em linguagens como Python e JavaScript (a utilizada neste jogo), bem como a partir de códigos em blocos, como o Scratch e o Microsoft MakeCode.
+Our objective was to demonstrate that programming does not have to be boring. We created a game using simple materials, some of which are recyclable, and a micro:bit. This versatile device can be used to create games and practical applications. It supports programming languages such as Python and JavaScript (used in this game), as well as block-based programming environments such as Scratch and Microsoft MakeCode.
 
-## Botão A
-Inicia o jogo e termina-o caso já tenha sido iniciado.
+## Button A
 
-## Botão B
-Aumenta o limite máximo de pontuação, que inicialmente é 3.
+Starts the game or ends it if it is already running.
 
-# Microbit
+## Button B
 
-![Microbit](https://i.imgur.com/HXTXtZX.png)
+Increases the maximum score, which is initially set to 3.
+
+# micro:bit
+
+![micro:bit](https://i.imgur.com/HXTXtZX.png)
